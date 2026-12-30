@@ -1,0 +1,1 @@
+Lints SSH client config paths passed via environment variables, formats warnings as a Markdown table, and writes reports atomically via a temporary file.
